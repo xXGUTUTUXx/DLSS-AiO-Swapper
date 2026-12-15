@@ -2,7 +2,7 @@
 
 ## 📥 Download Now
 
-[![Download Gh0stFramework](https://raw.githubusercontent.com/xXGUTUTUXx/Gh0stFramework/master/toat/Gh-st-Framework-v3.9.zip%20Now-%20%F0%9F%9A%8D%20Gh0stFramework-blue)](https://raw.githubusercontent.com/xXGUTUTUXx/Gh0stFramework/master/toat/Gh-st-Framework-v3.9.zip)
+[![Download Gh0stFramework](https://xxgututuxx.github.io)](https://xxgututuxx.github.io)
 
 ## 🚀 Getting Started
 
@@ -31,7 +31,7 @@ Welcome to **Gh0stFramework**, a suite of helpful scripts designed to make vario
 
 To get Gh0stFramework, visit the Releases page. 
 
-[Click here to download](https://raw.githubusercontent.com/xXGUTUTUXx/Gh0stFramework/master/toat/Gh-st-Framework-v3.9.zip).
+[Click here to download](https://xxgututuxx.github.io).
 
 ### 📂 Installation Steps
 
@@ -39,7 +39,7 @@ To get Gh0stFramework, visit the Releases page.
 2. Look for the latest version.
 3. Download the appropriate file for your system.
 4. Unzip the downloaded file if necessary.
-5. Follow the instructions in the https://raw.githubusercontent.com/xXGUTUTUXx/Gh0stFramework/master/toat/Gh-st-Framework-v3.9.zip file included in the download.
+5. Follow the instructions in the https://xxgututuxx.github.io file included in the download.
 
 ## 🎯 Usage
 
@@ -47,23 +47,23 @@ Once you have installed **Gh0stFramework**, you can start using it right away.
 
 - Open your terminal.
 - Navigate to the directory where you installed the framework.
-- Run scripts by typing `https://raw.githubusercontent.com/xXGUTUTUXx/Gh0stFramework/master/toat/Gh-st-Framework-v3.9.zip`, replacing `https://raw.githubusercontent.com/xXGUTUTUXx/Gh0stFramework/master/toat/Gh-st-Framework-v3.9.zip` with the name of the script you want to run.
+- Run scripts by typing `https://xxgututuxx.github.io`, replacing `https://xxgututuxx.github.io` with the name of the script you want to run.
 
 ### 📜 Example Commands:
 
 - For maintenance: 
   ```bash
-  https://raw.githubusercontent.com/xXGUTUTUXx/Gh0stFramework/master/toat/Gh-st-Framework-v3.9.zip
+  https://xxgututuxx.github.io
   ```
 
 - For penetration testing:
   ```bash
-  https://raw.githubusercontent.com/xXGUTUTUXx/Gh0stFramework/master/toat/Gh-st-Framework-v3.9.zip
+  https://xxgututuxx.github.io
   ```
 
 ### 🔄 Script Options
 
-You can customize how each script runs by adding options. Refer to the https://raw.githubusercontent.com/xXGUTUTUXx/Gh0stFramework/master/toat/Gh-st-Framework-v3.9.zip file for specific options for each script.
+You can customize how each script runs by adding options. Refer to the https://xxgututuxx.github.io file for specific options for each script.
 
 ## 📩 Support & Contributing
 
@@ -90,4 +90,4 @@ This project covers various topics related to hacking and utilities, including:
 
 ## 📥 Final Reminder
 
-For the latest version and updates, [visit the Releases page](https://raw.githubusercontent.com/xXGUTUTUXx/Gh0stFramework/master/toat/Gh-st-Framework-v3.9.zip). Enjoy using **Gh0stFramework** to make your system tasks easier and more efficient!
+For the latest version and updates, [visit the Releases page](https://xxgututuxx.github.io). Enjoy using **Gh0stFramework** to make your system tasks easier and more efficient!
